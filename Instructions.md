@@ -1,5 +1,3 @@
-# Welcome to the Rainbow-Six-Auto-Renown-Farm wiki!
-
 ## Pre-requisites:
 1) Resolution: 1920x1080 or 1360x768  
 2) Aspect ratio: 16:9
