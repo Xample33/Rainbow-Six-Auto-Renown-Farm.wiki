@@ -1,14 +1,16 @@
 # Welcome to the Rainbow-Six-Auto-Renown-Farm wiki!
 
 ## Pre-requisites:
-1) Resolution: 1920x1080 or 1360x768
+1) Resolution: 1920x1080 or 1360x768  
 2) Aspect ratio: 16:9
 3) Screen: fullscreen
 4) Language: english <br />
+[images](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/wiki/Images#display-options)
 
 &nbsp; **Matchmaking options:**
 1) Game mode preferences: only protect hostage
-2) Map preferences: only tower
+2) Map preferences: only tower <br />
+[images](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/wiki/Images#matchmaking-options)
 
 ## How to install ad use:
 1) Go to [relases](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/releases) and download the latest version source code.
