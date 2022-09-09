@@ -23,4 +23,4 @@
 
 If you have any problems open an [issue](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/issues) or contact me on telegram (@Xamplee)
 
-#### Note: some antivirus maybe block the execution, disable it or add run.bat and bot.py to exceptions list.
+**Note: some antivirus maybe block the execution, disable it or add run.bat and bot.py to exceptions list.**
