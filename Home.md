@@ -4,10 +4,11 @@
 1) Resolution: 1920x1080 or 1360x768
 2) Aspect ratio: 16:9
 3) Screen: fullscreen
-4) Language: english
-### Matchmaking options: 
-  1) Game mode preferences: only protect hostage
-  2) Map preferences: only tower
+4) Language: english <br />
+
+&nbsp; **Matchmaking options:**
+1) Game mode preferences: only protect hostage
+2) Map preferences: only tower
 
 ## How to install ad use:
 1) Go to [relases](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/releases) and download the latest version source code.
