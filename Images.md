@@ -1,2 +1,7 @@
-## Matchmaking options:
-<img src="https://user-images.githubusercontent.com/54323615/189250190-447a3326-1639-4fa5-a172-9a64c7fb8bf1.png" width="400" height="300">
+### Matchmaking options:
+<img src="https://user-images.githubusercontent.com/54323615/189251408-28f6dbe9-1ccf-4408-85ec-a2846f440821.png"><br>
+_(only protect hostage on)_
+
+### Display options: 
+<img src="https://user-images.githubusercontent.com/54323615/189251681-696f104a-d3c7-455e-9ce7-d78fc4048a69.png"><br>
+_(resolution 1920x1080 or 1360x768, full screen, 16:9 aspect ratio)_
