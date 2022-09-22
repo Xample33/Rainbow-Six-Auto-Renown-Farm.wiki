@@ -1,7 +1,7 @@
 ## Pre-requisites:
-1) Resolution: 1920x1080 or 1360x768  
+1) Resolution: 1920x1080 or 1366x768  or 1360x768  
 2) Aspect ratio: 16:9
-3) Screen: fullscreen
+3) Screen: fullscreen or borderless
 4) Language: english <br />
 [images](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/wiki/Images#display-options)
 
