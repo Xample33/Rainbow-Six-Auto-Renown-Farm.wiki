@@ -17,6 +17,6 @@
 6) Switch to rainbow six window
 7) Enjoy!
 
-If you have any problems open an [issue](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/issues) or contact me on telegram (@Xamplee)
+If you have any problems open an [issue](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/issues) or contact me on [telegram](https://t.me/xamplee) (@Xamplee)
 
 **Note: some antivirus maybe block the execution, disable it or add bot.exe to exceptions list.**
