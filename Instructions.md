@@ -11,7 +11,7 @@
 [images](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/wiki/Images#matchmaking-options)
 
 ## How to install ad use:
-1) Go to [relases](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/releases) and download `Rainbow-Six-Auto-Renown-Farm-Windows`.
+1) Go to [relases](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/releases) and download `Rainbow-Six-Auto-Renown-Farm-Windows.zip`.
 2) Extract the zip where do you want.
 3) Run `bot.exe`
 6) Switch to rainbow six window
