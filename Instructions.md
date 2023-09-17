@@ -11,12 +11,9 @@
 [images](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/wiki/Images#matchmaking-options)
 
 ## How to use:
-1) Go to [relases](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/releases) and download `Rainbow-Six-Auto-Renown-Farm-Windows.zip`.
+1) Go to [relases](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/releases) and download `R6S-Auto-Renown-Farm.zip`.
 2) Extract the zip where do you want.
-3) Run `bot.exe`
-6) Switch to rainbow six window
-7) Enjoy!
+3) Run `r6sfarm.exe`
+6) Enjoy!
 
 If you have any problems open an [issue](https://github.com/Xample33/Rainbow-Six-Auto-Renown-Farm/issues) or contact me on [telegram](https://t.me/xamplee) (@Xamplee)
-
-> **Note** some antivirus maybe block the execution, disable it or add bot.exe to exceptions list.
